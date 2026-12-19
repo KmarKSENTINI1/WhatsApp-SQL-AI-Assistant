@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+src/logs/
+*.log
+.vscode/
+.idea/
+_bmad/config.user.toml

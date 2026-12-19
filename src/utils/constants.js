@@ -1,0 +1,1 @@
+// Constantes globales de l'application (messages, codes d'erreur, etc.)
